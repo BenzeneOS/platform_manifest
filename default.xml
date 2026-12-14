@@ -37,7 +37,7 @@
     <linkfile src="tools" dest="build/tools"/>
   </project>
   <project path="build/pesto" name="platform/build/pesto" groups="pdk"/>
-  <project path="build/release" name="platform_build_release" groups="pdk,tradefed,sysui-studio" remote="grapheneos" aosp-name="platform/build/release"/>
+  <project path="build/release" name="platform_build_release" groups="pdk,tradefed,sysui-studio" remote="benzeneos" revision="17-qpr2-benzene" aosp-name="platform/build/release"/>
   <project path="build/soong" name="platform_build_soong" groups="pdk,tradefed,sysui-studio" remote="benzeneos" revision="17-qpr2-benzene" aosp-name="platform/build/soong">
     <linkfile src="root.bp" dest="Android.bp"/>
     <linkfile src="bootstrap.bash" dest="bootstrap.bash"/>
@@ -71,7 +71,7 @@
   <project path="device/google/laguna-kernels/6.18" name="device_google_laguna-kernels_6.18" remote="grapheneos" clone-depth="1"/>
   <project path="device/google/lynx-kernels/6.1" name="device_google_lynx-kernels_6.1" remote="benzeneos" revision="17-qpr2-benzene" clone-depth="1"/>
   <project path="device/google/pantah-kernels/6.1" name="device_google_pantah-kernels_6.1" remote="benzeneos" revision="17-qpr2-benzene" clone-depth="1"/>
-  <project path="device/google/pixel-kernels/6.18" name="device_google_pixel-kernels_6.18" remote="grapheneos" clone-depth="1"/>
+  <project path="device/google/pixel-kernels/6.18" name="device_google_pixel-kernels_6.18" remote="benzeneos" revision="17-qpr2-benzene" clone-depth="1"/>
   <project path="device/google/raviole-kernels/6.1" name="device_google_raviole-kernels_6.1" remote="benzeneos" revision="17-qpr2-benzene" clone-depth="1"/>
   <project path="device/google/sdv" name="device/google/sdv" groups="swcar,pdk" clone-depth="1"/>
   <project path="device/google/sdv_display_safety" name="device/google/sdv_display_safety" groups="swcar,pdk" clone-depth="1"/>
